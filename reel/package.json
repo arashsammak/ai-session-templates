@@ -1,0 +1,27 @@
+{
+  "name": "reel-template",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "film": "node scripts/run.mjs film",
+    "scenes": "node scripts/make-scenes.mjs",
+    "sound": "node scripts/make-sound.mjs",
+    "cut": "node scripts/cut.mjs",
+    "render": "node scripts/run.mjs render",
+    "frames": "node scripts/frames.mjs",
+    "preview": "node scripts/run.mjs preview"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.15",
+    "typescript": "^6.0.3"
+  }
+}

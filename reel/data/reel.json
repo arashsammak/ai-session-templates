@@ -1,0 +1,36 @@
+{
+  "title": "ادیت ویدیو\nبدون نرم‌افزار ادیت",
+  "titleSeconds": 2.2,
+  "accent": "#3ce8ae",
+  "captions": [
+    {
+      "start": 0.1,
+      "end": 2.35,
+      "text": "سلام! من یه ویدیوی خام بودم",
+      "highlight": "خام"
+    },
+    {
+      "start": 2.45,
+      "end": 4.57,
+      "text": "سکوت‌ها رو FFmpeg برید",
+      "highlight": "FFmpeg"
+    },
+    {
+      "start": 4.67,
+      "end": 6.8,
+      "text": "زیرنویس رو Remotion ساخت",
+      "highlight": "Remotion"
+    },
+    {
+      "start": 6.9,
+      "end": 8.45,
+      "text": "تو فقط بگو چی می‌خوای",
+      "highlight": "بگو"
+    }
+  ],
+  "inserts": [],
+  "end": {
+    "text": "الگوی این ویدیو رایگانه",
+    "seconds": 1.8
+  }
+}

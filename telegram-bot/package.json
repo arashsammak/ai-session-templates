@@ -1,0 +1,12 @@
+{
+  "name": "telegram-project-bot",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "setup": "node bot.mjs setup",
+    "start": "node bot.mjs start",
+    "stop": "node bot.mjs stop",
+    "test": "node --test test/bot.test.mjs"
+  }
+}

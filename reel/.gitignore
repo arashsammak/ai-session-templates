@@ -1,0 +1,16 @@
+node_modules/
+out/
+raw/*
+!raw/.gitkeep
+public/cut.mp4
+public/broll/*
+!public/broll/.gitkeep
+.DS_Store
+
+# Telegram and private local settings
+outbox/
+inbox/
+data/inbox/
+.env
+.env.*
+*.log

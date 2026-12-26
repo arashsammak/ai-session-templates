@@ -1,0 +1,4 @@
+.env
+.env.pid
+bot.log
+.DS_Store

@@ -1,0 +1,5 @@
+# Codex may work freely inside this folder. For anything else (internet, opening a port) it asks you first.
+# Codex reads this file only after you answer "Trust and continue" the first time.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+approvals_reviewer = "user"

@@ -1,0 +1,30 @@
+{
+  "input": "",
+  "duration": 8.6,
+  "segments": [
+    {
+      "rawStart": 0.69,
+      "rawEnd": 3.09,
+      "start": 0,
+      "end": 2.4
+    },
+    {
+      "rawStart": 5.09,
+      "rawEnd": 7.32,
+      "start": 2.4,
+      "end": 4.62
+    },
+    {
+      "rawStart": 9.09,
+      "rawEnd": 11.32,
+      "start": 4.62,
+      "end": 6.85
+    },
+    {
+      "rawStart": 12.79,
+      "rawEnd": 14.41,
+      "start": 6.85,
+      "end": 8.47
+    }
+  ]
+}

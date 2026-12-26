@@ -1,0 +1,12 @@
+# Your real money data never goes to GitHub
+data/my-ledger.js
+data/my-ledger.js.bak
+data/my-ledger.js.tmp
+data/my-ledger.*.js
+data/inbox/*
+!data/inbox/.gitkeep
+*.pdf
+.DS_Store
+app/node_modules/
+
+/outbox/

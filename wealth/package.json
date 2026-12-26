@@ -1,0 +1,12 @@
+{
+  "name": "daftar-mali",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "stop": "node tools/serve.js stop",
+    "demo": "node tools/ledger.js new --demo",
+    "test": "node --test test/*.test.js"
+  }
+}
